@@ -4,9 +4,36 @@
 
 A coroutine is an instance of suspendable computation. It is conceptually similar to a thread, in the sense that it takes a block of code to run that works concurrently with the rest of the code. However, a coroutine is not bound to any particular thread. It may suspend its execution in one thread and resume in another one. [(Source)](https://kotlinlang.org/docs/coroutines-basics.html#your-first-coroutine)
 
+Many coroutines can operate at the same time in a single thread. [(Source)](https://www.youtube.com/watch?v=F63mhZk-1-Y&t=435s)
+
 ## Suspending functions
 
 A suspending function is simply a function with the `suspend` keyword. This keyword allows the function to be paused and resumed at a later time. It can execute a long-running operation and wait for it to complete without blocking the underlying thread, so other coroutines may run and use the underlying thread (i.e. it can execute said long-running operation asynchronously). [(Source)](https://stackoverflow.com/a/52925057/12367873)
 
 Suspending functions can be invoked only by another suspending function or within a coroutine.
 
+## Motivations vs other approaches
+
+How exactly to prevent our applications from blocking? Whether we're developing desktop, mobile, or even server-side applications, we want to avoid having the user wait or what's worse cause bottlenecks that would prevent an application from scaling. [(Source)](https://kotlinlang.org/docs/async-programming.html)
+
+### Coroutines vs Threads
+
+* Threads are expensive resources.
+* Threads are not infinite.
+* Some platforms, such as JavaScript, do not even support threads.
+* Threads are not easy to debug (e.g. race conditions).
+
+### Coroutines vs Callbacks
+
+* Usually a function that is used as a callback, often ends up needing its own callback. This leads to a series of nested callbacks which lead to incomprehensible code. (See: [Callback Hell/Pyramid of Doom](https://en.wikipedia.org/wiki/Pyramid_of_doom_(programming)).)
+* The nesting model makes error handling and propagation of these somewhat more complicated.
+
+### Coroutines vs Futures/Promises
+
+* Usually there's a need to learn a completely new API such as `thenCompose` or `thenAccept`, which can also vary across platforms.
+* Specific return type. The return type moves away from the actual data that we need and instead returns a new type `Promise` which has to be introspected.
+* Error handling can be complicated. The propagation and chaining of errors aren't always straightforward.
+
+### Alternative: Reactive extensions (Rx)
+
+The idea behind Rx is to move towards what's called observable streams whereby we now think of data as streams (infinite amounts of data) and these streams can be observed. In practical terms, Rx is simply the **Observer** Pattern with a series of extensions which allow us to operate on the data. "Everything is a stream, and it's observable."
