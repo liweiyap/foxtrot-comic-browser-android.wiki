@@ -28,6 +28,12 @@ How exactly to prevent our applications from blocking? Whether we're developing 
 * Usually a function that is used as a callback, often ends up needing its own callback. This leads to a series of nested callbacks which lead to incomprehensible code. (See: [Callback Hell/Pyramid of Doom](https://en.wikipedia.org/wiki/Pyramid_of_doom_(programming)).)
 * The nesting model makes error handling and propagation of these somewhat more complicated.
 
+### Coroutines vs `AsyncTask`
+
+`AsyncTask` has been deprecated as of API level 30.
+
+`AsyncTask` was intended to enable proper and easy use of the UI thread. However, the most common use case was for integrating into UI, and that would cause `Context` leaks, missed callbacks, or crashes on configuration changes. It also has inconsistent behaviour on different versions of the platform, swallows exceptions from doInBackground, and does not provide much utility over using `Executor`s directly. [(Source)](https://developer.android.com/reference/kotlin/android/os/AsyncTask)
+
 ### Coroutines vs Futures/Promises
 
 * Usually there's a need to learn a completely new API such as `thenCompose()` or `thenAccept()`, which can also vary across platforms.
