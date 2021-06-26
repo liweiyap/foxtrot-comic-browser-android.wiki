@@ -43,3 +43,20 @@ How exactly to prevent our applications from blocking? Whether we're developing 
 ### Alternative: Reactive extensions (Rx)
 
 The idea behind Rx is to move towards what's called observable streams whereby we now think of data as streams (infinite amounts of data) and these streams can be observed. In practical terms, Rx is simply the **Observer** Pattern with a series of extensions which allow us to operate on the data. "Everything is a stream, and it's observable."
+
+## Dispatchers (`IO`/`Default` vs `Main`) for _main-safety_
+
+_Main-safety_ means that a function is safe to call from the main thread. If a class is doing long-running blocking operations in a coroutine, it's in charge of moving the execution off the main thread using `withContext()`. Suspend functions should be main-safe. [(Source)](https://developer.android.com/kotlin/coroutines/coroutines-best-practices#main-safe)
+
+See [link](https://developer.android.com/kotlin/coroutines/coroutines-adv#main-safety) for when to use each dispatcher, and also an example that explains which line of code is run in which dispatcher.
+
+## Best practices
+
+* [ViewModel classes should prefer creating coroutines instead of exposing suspend functions to perform business logic.](https://developer.android.com/kotlin/coroutines/coroutines-best-practices#viewmodel-coroutines)
+* [Inject dispatchers when creating new coroutines or calling `withContext()`.](https://developer.android.com/kotlin/coroutines/coroutines-best-practices#inject-dispatchers) This makes testing easier as you can replace those dispatchers in unit and instrumentation tests with a `TestCoroutineDispatcher` to make your tests more deterministic.
+
+## More Examples
+
+### Documentation
+
+* https://developer.android.com/kotlin/coroutines
