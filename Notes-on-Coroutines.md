@@ -32,7 +32,7 @@ How exactly to prevent our applications from blocking? Whether we're developing 
 
 `AsyncTask` has been deprecated as of API level 30.
 
-`AsyncTask` was intended to enable proper and easy use of the UI thread. However, the most common use case was for integrating into UI, and that would cause `Context` leaks, missed callbacks, or crashes on configuration changes. It also has inconsistent behaviour on different versions of the platform, swallows exceptions from doInBackground, and does not provide much utility over using `Executor`s directly. [(Source)](https://developer.android.com/reference/kotlin/android/os/AsyncTask)
+`AsyncTask` was intended to enable proper and easy use of the UI thread. However, the most common use case was for integrating into UI, and that would cause `Context` leaks (see: [link](https://proandroiddev.com/a-quick-story-about-async-callbacks-memory-leaks-weakreferences-and-misconceptions-78003b3d6b26) and [link](https://stackoverflow.com/a/58767934/12367873)), missed callbacks, or crashes on configuration changes. It also has inconsistent behaviour on different versions of the platform, swallows exceptions from doInBackground, and does not provide much utility over using `Executor`s directly. [(Source)](https://developer.android.com/reference/kotlin/android/os/AsyncTask)
 
 ### Coroutines vs Futures/Promises
 
