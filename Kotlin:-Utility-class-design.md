@@ -1,4 +1,4 @@
-# Utility classes
+# Utility class design
 
 ## Recommended approach
 
