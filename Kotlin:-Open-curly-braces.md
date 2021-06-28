@@ -1,4 +1,4 @@
-# Kotlin: Open Curly Braces
+# Open curly braces
 
 [(Source)](https://discuss.kotlinlang.org/t/sam-style-curly-brace-quirk/2385)
 
