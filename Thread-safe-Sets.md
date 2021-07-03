@@ -55,3 +55,8 @@ Use this only for really small sets which will be read (iterated) often and chan
 ## Sources
 
 * https://stackoverflow.com/questions/6720396/different-types-of-thread-safe-sets-in-java/6720658
+* https://stackoverflow.com/questions/6992608/why-there-is-no-concurrenthashset-against-concurrenthashmap
+
+## Motivations
+
+* https://medium.com/androiddevelopers/bridging-the-gap-between-coroutines-jvm-threads-and-concurrency-problems-864e563bd7c
