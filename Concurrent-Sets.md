@@ -1,4 +1,4 @@
-# Thread-safe `Set`s
+# Concurrent/Thread-safe `Set`s
 
 ## `ConcurrentHashMap.newKeySet()`
 
