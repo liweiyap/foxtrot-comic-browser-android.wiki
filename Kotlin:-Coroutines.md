@@ -60,3 +60,7 @@ See [link](https://developer.android.com/kotlin/coroutines/coroutines-adv#main-s
 ### Documentation
 
 * https://developer.android.com/kotlin/coroutines
+
+## Stack Overflow
+
+* [Calling a suspend function in a non-suspend function](https://stackoverflow.com/questions/60919283/how-to-pass-the-result-of-a-suspending-function-to-a-non-suspending-function)
