@@ -6,4 +6,4 @@
 
 ## Other notes
 
-* [If a function in the `Dao` returns a `Flow`, there is no need to suspend.](https://stackoverflow.com/a/58998653/12367873)
+* [If a function in the `Dao` returns a `Flow`, there is no need to suspend it.](https://stackoverflow.com/a/58998653/12367873)
