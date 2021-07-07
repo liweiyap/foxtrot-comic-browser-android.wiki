@@ -11,3 +11,4 @@
 
 * See official documentation [here](https://material.io/components/date-pickers/android#using-date-pickers). Extends `DialogFragment`.
 * Also does not seem to support highlighting of multiple dates.
+* However, useful for design tips. (See [here](https://material.io/components/date-pickers#mobile-pickers).)
