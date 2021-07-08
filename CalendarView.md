@@ -12,3 +12,18 @@
 * See official documentation [here](https://material.io/components/date-pickers/android#using-date-pickers). Extends `DialogFragment`.
 * Also does not seem to support highlighting of multiple dates.
 * However, useful for design tips. (See [here](https://material.io/components/date-pickers#mobile-pickers).)
+
+## [`com.haibin.calendarview`](https://github.com/huanghaibin-dev/CalendarView) (7.7k stars on GitHub)
+
+* I can't get Android Studio to recognise it. Is it because this is missing?
+
+```
+<dependency>
+  <groupId>com.haibin</groupId>
+  <artifactId>calendarview</artifactId>
+  <version>3.7.0</version>
+  <type>pom</type>
+</dependency>
+```
+
+Or perhaps the `proguard-rules` also have to be specified for the Debug build variant.
