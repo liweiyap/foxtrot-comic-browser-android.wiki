@@ -15,6 +15,7 @@
 
 ## [`com.haibin.calendarview`](https://github.com/huanghaibin-dev/CalendarView) (7.7k stars on GitHub)
 
+* Extends `FrameLayout`.
 * I can't get Android Studio to recognise it.
 
 ```
