@@ -27,19 +27,6 @@ Possible solution:
  - Declare repository providing the artifact, see the documentation at https://docs.gradle.org/current/userguide/declaring_repositories.html
 ```
 
-Is it because this is missing?
-
-```
-<dependency>
-  <groupId>com.haibin</groupId>
-  <artifactId>calendarview</artifactId>
-  <version>3.7.0</version>
-  <type>pom</type>
-</dependency>
-```
-
-Or perhaps the `proguard-rules` also have to be specified for the Debug build variant.
-
 ## [`com.prolificinteractive.materialcalendarview.MaterialCalendarView`](https://github.com/prolificinteractive/material-calendarview) (5.7k stars on GitHub)
 
 * Extends `ViewGroup`.
