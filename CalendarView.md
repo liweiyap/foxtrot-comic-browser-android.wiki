@@ -49,3 +49,5 @@ Or perhaps the `proguard-rules` also have to be specified for the Debug build va
 ## [`com.prolificinteractive.materialcalendarview.MaterialCalendarView`](https://github.com/prolificinteractive/material-calendarview) (5.7k stars on GitHub)
 
 * Extends `ViewGroup`.
+* For a list of examples, run the [sample app](https://github.com/prolificinteractive/material-calendarview/tree/master/sample).
+* [Does not support year view.](https://github.com/prolificinteractive/material-calendarview/issues/624)
