@@ -15,7 +15,24 @@
 
 ## [`com.haibin.calendarview`](https://github.com/huanghaibin-dev/CalendarView) (7.7k stars on GitHub)
 
-* I can't get Android Studio to recognise it. Is it because this is missing?
+* I can't get Android Studio to recognise it.
+
+```
+Execution failed for task ':app:checkDebugAarMetadata'.
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Could not find com.haibin:calendarview:3.7.1.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/haibin/calendarview/3.7.1/calendarview-3.7.1.pom
+       - https://repo.maven.apache.org/maven2/com/haibin/calendarview/3.7.1/calendarview-3.7.1.pom
+       - https://jitpack.io/com/haibin/calendarview/3.7.1/calendarview-3.7.1.pom
+     Required by:
+         project :app
+
+Possible solution:
+ - Declare repository providing the artifact, see the documentation at https://docs.gradle.org/current/userguide/declaring_repositories.html
+```
+
+Is it because this is missing?
 
 ```
 <dependency>
