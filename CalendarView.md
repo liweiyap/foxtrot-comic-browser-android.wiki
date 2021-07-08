@@ -45,3 +45,7 @@ Is it because this is missing?
 ```
 
 Or perhaps the `proguard-rules` also have to be specified for the Debug build variant.
+
+## [`com.prolificinteractive.materialcalendarview.MaterialCalendarView`](https://github.com/prolificinteractive/material-calendarview) (5.7k stars on GitHub)
+
+* Extends `ViewGroup`.
