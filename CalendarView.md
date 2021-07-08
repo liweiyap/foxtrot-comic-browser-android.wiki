@@ -51,3 +51,9 @@ Or perhaps the `proguard-rules` also have to be specified for the Debug build va
 * Extends `ViewGroup`.
 * For a list of examples, run the [sample app](https://github.com/prolificinteractive/material-calendarview/tree/master/sample).
 * [Does not support year view.](https://github.com/prolificinteractive/material-calendarview/issues/624)
+
+## [`com.kizitonwose.calendarview.CalendarView`](https://github.com/kizitonwose/CalendarView) (2.6k stars on GitHub)
+
+* Extends `RecyclerView`.
+* For a list of examples, run the [sample app](https://github.com/kizitonwose/CalendarView/tree/master/sample).
+* [Lead author says year scroll or selection is possible, but I can't find it in the examples.](https://github.com/kizitonwose/CalendarView/issues/270)
