@@ -7,12 +7,6 @@
 
 > `CalendarView` does not support *highlighting of multiple dates*, since the point of `CalendarView` is to allow the user to choose a date.
 
-## `MaterialDatePicker` from Material Components
-
-* See official documentation [here](https://material.io/components/date-pickers/android#using-date-pickers). Extends `DialogFragment`.
-* Also does not seem to support highlighting of multiple dates.
-* However, useful for design tips. (See [here](https://material.io/components/date-pickers#mobile-pickers).)
-
 ## [`com.haibin.calendarview`](https://github.com/huanghaibin-dev/CalendarView) (7.7k stars on GitHub)
 
 * Extends `FrameLayout`.
