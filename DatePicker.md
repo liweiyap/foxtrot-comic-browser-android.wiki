@@ -6,7 +6,7 @@
 * Also does not seem to support highlighting of multiple dates.
 * However, useful for design tips. (See [here](https://material.io/components/date-pickers#mobile-pickers).)
 
-## [`com.aminography:primedatepicker`](https://github.com/aminography/PrimeDatePicker) (309 stars on GitHub)
+## [`com.aminography:primedatepicker`](https://github.com/aminography/PrimeDatePicker) (>300 stars on GitHub)
 
 * [Does not support selection of years.](https://github.com/aminography/PrimeDatePicker/issues/6)
 
