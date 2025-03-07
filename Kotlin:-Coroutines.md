@@ -2,6 +2,12 @@
 
 ## Introduction
 
+### Race conditions
+
+* When 2 threads try to access the same resource and change it at the same time.
+* We might not know the order in which the threads attempt to access the resource.
+* Solution: Locking
+
 ### Deadlocks
 
 * Soldier A has an arrow. Soldier B has a bow.
