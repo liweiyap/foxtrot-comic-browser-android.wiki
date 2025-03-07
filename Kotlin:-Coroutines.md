@@ -1,5 +1,36 @@
 # Coroutines
 
+## Introduction
+
+### Deadlocks
+
+* Soldier A has an arrow. Soldier B has a bow.
+* Soldier A needs the bow to finish his task, but cannot get the bow because B has locked on to it.
+* Soldier B needs the arrow to finish his task, but cannot get the arrow because A has locked on to it.
+
+### Solution to deadlocks
+
+* Order locks
+
+```
+arrow.lock();          | arrow.lock();
+bow.lock();            | bow.lock();
+soldierB.shoot();      | soldierB.shoot();
+bow.unlock();          | arrow.unlock();  // no lock ordering
+soldierA.shoot();      | soldierA.shoot();  // DEADLOCK: Soldier A needs the bow to finish his task, but cannot get the bow because B has locked on to it.
+arrow.unlock();  // OK | bow.unlock();
+```
+
+* RAII
+  * e.g. `std::lock_guard` wraps around `std::mutex` so it will automatically unlock the mutex on destruction.
+
+* Alternative: COROUTINES
+  * TLDR
+    * e.g. `CoroutineScope` is a coroutine.
+    * not bound to any one thread; may suspend its execution in one thread and resume in another.
+    * coroutine executes suspending func.
+      * suspending funcs can be paused and resumed at a later time **without blocking** the underlying thread so that other threads may use the coroutine.
+
 ## Definition of coroutines
 
 A coroutine, e.g. `CoroutineScope`, is an instance of suspendable computation. It is conceptually similar to a thread, in the sense that it takes a block of code to run that works concurrently with the rest of the code. However, a coroutine is not bound to any particular thread. It may suspend its execution in one thread and resume in another one. [(Source)](https://kotlinlang.org/docs/coroutines-basics.html#your-first-coroutine)
