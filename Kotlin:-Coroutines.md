@@ -2,7 +2,7 @@
 
 ## Definition of coroutines
 
-A coroutine is an instance of suspendable computation. It is conceptually similar to a thread, in the sense that it takes a block of code to run that works concurrently with the rest of the code. However, a coroutine is not bound to any particular thread. It may suspend its execution in one thread and resume in another one. [(Source)](https://kotlinlang.org/docs/coroutines-basics.html#your-first-coroutine)
+A coroutine, e.g. `CoroutineScope`, is an instance of suspendable computation. It is conceptually similar to a thread, in the sense that it takes a block of code to run that works concurrently with the rest of the code. However, a coroutine is not bound to any particular thread. It may suspend its execution in one thread and resume in another one. [(Source)](https://kotlinlang.org/docs/coroutines-basics.html#your-first-coroutine)
 
 Many coroutines can operate at the same time in a single thread [(Source)](https://www.youtube.com/watch?v=F63mhZk-1-Y&t=435s). Hence, `delay(msec)` is not the same as `Thread.sleep(msec)`.
 
