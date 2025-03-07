@@ -10,7 +10,7 @@ Many coroutines can operate at the same time in a single thread [(Source)](https
 
 A suspending function is simply a function with the `suspend` keyword. This keyword allows the function to be paused and resumed at a later time. It can execute a long-running operation and wait for it to complete without blocking the underlying thread, so other coroutines may run and use the underlying thread (i.e. it can execute said long-running operation asynchronously). [(Source)](https://stackoverflow.com/a/52925057/12367873)
 
-Suspending functions can be invoked only by another suspending function or within a coroutine.
+Suspending functions can be invoked only by another suspending function or within a coroutine. **A suspending function is what a coroutine executes.**
 
 ## Motivations vs other approaches
 
