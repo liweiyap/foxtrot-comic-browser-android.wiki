@@ -13,6 +13,7 @@
 * Soldier A has an arrow. Soldier B has a bow.
 * Soldier A needs the bow to finish his task, but cannot get the bow because B has locked on to it.
 * Soldier B needs the arrow to finish his task, but cannot get the arrow because A has locked on to it.
+* TLDR: Thread A holding on to a resource that Thread B needs to finish, whilst Thread B holding on to another resource that Thread A needs to finish.
 
 ### Solution to deadlocks
 
